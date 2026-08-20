@@ -1,3 +1,73 @@
 <circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
 
+<item itemtype="Lm555" CircId="Lm555-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-632,-388" rotation="0" hflip="1" vflip="1" label="Lm555-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-564,-448" rotation="90" hflip="1" vflip="1" label="VCC" idLabPos="-7.95082,-12.0287" labelrot="-90" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="Ground-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-772,-264" rotation="0" hflip="1" vflip="1" label="Ground-11" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Capacitor" CircId="Capacitor-12" mainComp="false" ShowProp="Capacitance" Show_id="false" Show_Val="true" Pos="-736,-364" rotation="0" hflip="1" vflip="1" label="Capacitor-12" idLabPos="-16,-24" labelrot="0" valLabPos="-11.54,5.18909" valLabRot="0" Capacitance="0.1 µF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Capacitor" CircId="Capacitor-15" mainComp="false" ShowProp="Capacitance" Show_id="false" Show_Val="true" Pos="-736,-332" rotation="0" hflip="1" vflip="1" label="Capacitor-15" idLabPos="-16,-24" labelrot="0" valLabPos="-11.54,5.18909" valLabRot="0" Capacitance="0.1 µF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Resistor" CircId="Resistor-20" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-524,-372" rotation="0" hflip="1" vflip="1" label="Resistor-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-26" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-548,-300" rotation="90" hflip="1" vflip="1" label="Resistor-26" idLabPos="-16,-24" labelrot="0" valLabPos="-8.7018,-10.6237" valLabRot="-90" Resistance="1 MΩ" />
+
+<item itemtype="Oscope" CircId="Oscope-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-408,-188" rotation="0" hflip="1" vflip="1" label="Oscope-29" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="28031000000" TimPos="0,-1284712899,-370000000,-370000000," VolDiv="0.37,0.50856,1,1," Tunnels=",,,," Trigger="4" Filter="0 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="-1.85,0.30005,0,0," />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="-676,-364" />
+
+<item itemtype="Node" CircId="Node-14" mainComp="false" Pos="-772,-364" />
+
+<item itemtype="Node" CircId="Node-16" mainComp="false" Pos="-772,-332" />
+
+<item itemtype="Node" CircId="Node-19" mainComp="false" Pos="-564,-380" />
+
+<item itemtype="Node" CircId="Node-25" mainComp="false" Pos="-564,-428" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" Pos="-548,-372" />
+
+<item itemtype="Node" CircId="Node-28" mainComp="false" Pos="-692,-364" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Lm555-1-ePin5" endpinid="Node-13-0" pointList="-592,-364,-580,-364,-580,-300,-676,-300,-676,-364" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Node-13-2" endpinid="Lm555-1-ePin1" pointList="-676,-364,-676,-372,-640,-372" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Capacitor-12-lPin" endpinid="Node-14-1" pointList="-752,-364,-772,-364" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="Node-14-2" endpinid="Lm555-1-ePin0" pointList="-772,-364,-772,-380,-640,-380" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Lm555-1-ePin4" endpinid="Capacitor-15-rPin" pointList="-592,-356,-592,-332,-720,-332" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Capacitor-15-lPin" endpinid="Node-16-1" pointList="-752,-332,-772,-332" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Ground-11-Gnd" endpinid="Node-16-0" pointList="-772,-280,-772,-332" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Node-16-2" endpinid="Node-14-0" pointList="-772,-332,-772,-364" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-19-1" endpinid="Lm555-1-ePin3" pointList="-564,-380,-564,-268,-640,-268,-640,-356" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Lm555-1-ePin7" endpinid="Node-19-0" pointList="-592,-380,-564,-380" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="Resistor-20-rPin" endpinid="Node-25-1" pointList="-508,-372,-500,-372,-500,-428,-564,-428" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-19-2" endpinid="Node-25-0" pointList="-564,-380,-564,-428" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="Node-25-2" endpinid="Fixed Voltage-2-outnod" pointList="-564,-428,-564,-432" />
+
+<item itemtype="Connector" uid="Connector-92" startpinid="Node-27-1" endpinid="Resistor-26-lPin" pointList="-548,-372,-548,-316" />
+
+<item itemtype="Connector" uid="Connector-93" startpinid="Lm555-1-ePin6" endpinid="Node-27-0" pointList="-592,-372,-548,-372" />
+
+<item itemtype="Connector" uid="Connector-94" startpinid="Node-27-2" endpinid="Resistor-20-lPin" pointList="-548,-372,-540,-372" />
+
+<item itemtype="Connector" uid="Connector-95" startpinid="Node-28-1" endpinid="Resistor-26-rPin" pointList="-692,-364,-692,-260,-548,-260,-548,-284" />
+
+<item itemtype="Connector" uid="Connector-96" startpinid="Node-13-1" endpinid="Node-28-0" pointList="-676,-364,-692,-364" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="Node-28-2" endpinid="Capacitor-12-rPin" pointList="-692,-364,-720,-364" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="Lm555-1-ePin2" endpinid="Oscope-29-Pin0" pointList="-640,-364,-652,-364,-652,-236,-496,-236" />
+
 </circuit>

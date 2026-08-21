@@ -1,0 +1,279 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="74HC190-30" mainComp="false" Show_id="true" Show_Val="false" Pos="-572,-308" rotation="0" hflip="1" vflip="1" label="74HC190-30" idLabPos="-9.94717,-21.2434" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC190-31" mainComp="false" Show_id="true" Show_Val="false" Pos="-480,-212" rotation="0" hflip="1" vflip="1" label="74HC190-31" idLabPos="-10.5689,-18.1349" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Ground" CircId="Ground-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-660,-92" rotation="0" hflip="1" vflip="1" label="Ground-32" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Clock" CircId="Clock-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,-120" rotation="-90" hflip="1" vflip="1" label="Clock-36" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 Hz" Always_On="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-39" mainComp="false" Show_id="false" Show_Val="false" Pos="-596,-52" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-39" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-45" mainComp="false" Show_id="false" Show_Val="false" Pos="-544,-52" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-45" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-47" mainComp="false" Show_id="false" Show_Val="false" Pos="-756,-512" rotation="0" hflip="1" vflip="1" label="Seven Segment-47" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-48" mainComp="false" Show_id="false" Show_Val="false" Pos="-844,-444" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-48" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Subcircuit" CircId="74XX46-51" mainComp="false" Show_id="true" Show_Val="false" Pos="-832,-544" rotation="0" hflip="1" vflip="1" label="74XX46-51" idLabPos="-5.74035,-17.3506" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-52" mainComp="false" Show_id="false" Show_Val="false" Pos="-756,-512" rotation="0" hflip="1" vflip="1" label="Seven Segment-52" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-53" mainComp="false" Show_id="false" Show_Val="false" Pos="-844,-444" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-53" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Subcircuit" CircId="74XX46-56" mainComp="false" Show_id="true" Show_Val="false" Pos="-832,-544" rotation="0" hflip="1" vflip="1" label="74XX46-56" idLabPos="-5.74035,-17.3506" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-57" mainComp="false" Show_id="false" Show_Val="false" Pos="-736,-600" rotation="0" hflip="1" vflip="1" label="Seven Segment-57" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-58" mainComp="false" Show_id="false" Show_Val="false" Pos="-824,-532" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-58" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Subcircuit" CircId="74XX46-61" mainComp="false" Show_id="true" Show_Val="false" Pos="-812,-632" rotation="0" hflip="1" vflip="1" label="74XX46-61" idLabPos="-5.74035,-17.3506" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74XX46-67" mainComp="false" Show_id="true" Show_Val="false" Pos="-352,-308" rotation="0" hflip="1" vflip="1" label="74XX46-67" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74XX46-68" mainComp="false" Show_id="true" Show_Val="false" Pos="-352,-212" rotation="0" hflip="1" vflip="1" label="74XX46-68" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-69" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,-40" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-69" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-73" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,-276" rotation="0" hflip="1" vflip="1" label="Seven Segment-73" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-74" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,-180" rotation="0" hflip="1" vflip="1" label="Seven Segment-74" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="-660,-292" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="-660,-284" />
+
+<item itemtype="Node" CircId="Node-35" mainComp="false" Pos="-660,-276" />
+
+<item itemtype="Node" CircId="Node-37" mainComp="false" Pos="-636,-164" />
+
+<item itemtype="Node" CircId="Node-38" mainComp="false" Pos="-660,-252" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="-596,-148" />
+
+<item itemtype="Node" CircId="Node-41" mainComp="false" Pos="-660,-204" />
+
+<item itemtype="Node" CircId="Node-42" mainComp="false" Pos="-660,-196" />
+
+<item itemtype="Node" CircId="Node-43" mainComp="false" Pos="-660,-188" />
+
+<item itemtype="Node" CircId="Node-44" mainComp="false" Pos="-660,-180" />
+
+<item itemtype="Node" CircId="Node-46" mainComp="false" Pos="-544,-140" />
+
+<item itemtype="Node" CircId="Node-49" mainComp="false" Pos="-844,-488" />
+
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="-844,-472" />
+
+<item itemtype="Node" CircId="Node-54" mainComp="false" Pos="-844,-488" />
+
+<item itemtype="Node" CircId="Node-55" mainComp="false" Pos="-844,-472" />
+
+<item itemtype="Node" CircId="Node-59" mainComp="false" Pos="-824,-576" />
+
+<item itemtype="Node" CircId="Node-60" mainComp="false" Pos="-824,-560" />
+
+<item itemtype="Node" CircId="Node-70" mainComp="false" Pos="-388,-252" />
+
+<item itemtype="Node" CircId="Node-71" mainComp="false" Pos="-388,-164" />
+
+<item itemtype="Node" CircId="Node-72" mainComp="false" Pos="-388,-156" />
+
+<item itemtype="Node" CircId="Node-75" mainComp="false" Pos="-388,-100" />
+
+<item itemtype="Node" CircId="Node-76" mainComp="false" Pos="-228,-100" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="74HC190-30-D1" endpinid="Node-33-1" pointList="-580,-292,-660,-292" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Node-33-2" endpinid="74HC190-30-D0" pointList="-660,-292,-660,-300,-580,-300" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="74HC190-30-D2" endpinid="Node-34-1" pointList="-580,-284,-660,-284" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="Node-34-2" endpinid="Node-33-0" pointList="-660,-284,-660,-292" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="74HC190-30-D3" endpinid="Node-35-1" pointList="-580,-276,-660,-276" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="Node-35-2" endpinid="Node-34-0" pointList="-660,-276,-660,-284" />
+
+<item itemtype="Connector" uid="Connector-80" startpinid="74HC190-31-CP" endpinid="Node-37-1" pointList="-488,-164,-636,-164" />
+
+<item itemtype="Connector" uid="Connector-81" startpinid="74HC190-30-CP" endpinid="Node-37-0" pointList="-580,-260,-636,-260,-636,-164" />
+
+<item itemtype="Connector" uid="Connector-82" startpinid="Node-37-2" endpinid="Clock-36-outnod" pointList="-636,-164,-636,-136" />
+
+<item itemtype="Connector" uid="Connector-84" startpinid="74HC190-30-!CE" endpinid="Node-38-1" pointList="-580,-252,-660,-252" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="Node-38-2" endpinid="Node-35-0" pointList="-660,-252,-660,-276" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="74HC190-31-D/!U" endpinid="Node-40-1" pointList="-488,-148,-596,-148" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="74HC190-30-D/!U" endpinid="Node-40-0" pointList="-580,-244,-596,-244,-596,-148" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-40-2" endpinid="Fixed Voltage-39-outnod" pointList="-596,-148,-596,-68" />
+
+<item itemtype="Connector" uid="Connector-92" startpinid="74HC190-31-D0" endpinid="Node-41-1" pointList="-488,-204,-660,-204" />
+
+<item itemtype="Connector" uid="Connector-94" startpinid="Node-41-2" endpinid="Node-38-0" pointList="-660,-204,-660,-252" />
+
+<item itemtype="Connector" uid="Connector-95" startpinid="74HC190-31-D1" endpinid="Node-42-1" pointList="-488,-196,-660,-196" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="Node-42-2" endpinid="Node-41-0" pointList="-660,-196,-660,-204" />
+
+<item itemtype="Connector" uid="Connector-98" startpinid="74HC190-31-D2" endpinid="Node-43-1" pointList="-488,-188,-660,-188" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="Node-43-2" endpinid="Node-42-0" pointList="-660,-188,-660,-196" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="74HC190-31-D3" endpinid="Node-44-1" pointList="-488,-180,-660,-180" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Ground-32-Gnd" endpinid="Node-44-0" pointList="-660,-108,-660,-180" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Node-44-2" endpinid="Node-43-0" pointList="-660,-180,-660,-188" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="74HC190-30-!RC" endpinid="74HC190-31-!CE" pointList="-532,-268,-516,-268,-516,-156,-488,-156" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-46-1" endpinid="Fixed Voltage-45-outnod" pointList="-544,-140,-544,-68" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="74HC190-30-!PL" endpinid="Node-46-0" pointList="-580,-236,-580,-140,-544,-140" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Node-46-2" endpinid="74HC190-31-!PL" pointList="-544,-140,-488,-140" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="74XX46-51-RBI" endpinid="Node-49-1" pointList="-840,-496,-844,-496,-844,-488" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="74XX46-51-b" endpinid="Seven Segment-47-pin_b" pointList="-792,-528,-780,-528" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="74XX46-51-a" endpinid="Seven Segment-47-pin_a" pointList="-792,-536,-780,-536" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="74XX46-51-LT" endpinid="Node-49-0" pointList="-840,-488,-844,-488" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="74XX46-51-c" endpinid="Seven Segment-47-pin_c" pointList="-792,-520,-780,-520" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="74XX46-51-f" endpinid="Seven Segment-47-pin_f" pointList="-792,-496,-780,-496" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="74XX46-51-d" endpinid="Seven Segment-47-pin_d" pointList="-792,-512,-780,-512" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Seven Segment-47-pin_commona" endpinid="Node-50-1" pointList="-748,-480,-748,-472,-844,-472" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="74XX46-51-e" endpinid="Seven Segment-47-pin_e" pointList="-792,-504,-780,-504" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Node-49-2" endpinid="Node-50-0" pointList="-844,-488,-844,-472" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="74XX46-51-g" endpinid="Seven Segment-47-pin_g" pointList="-792,-488,-780,-488" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Node-50-2" endpinid="Fixed Voltage-48-outnod" pointList="-844,-472,-844,-460" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="74XX46-56-RBI" endpinid="Node-54-1" pointList="-840,-496,-844,-496,-844,-488" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="74XX46-56-b" endpinid="Seven Segment-52-pin_b" pointList="-792,-528,-780,-528" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="74XX46-56-a" endpinid="Seven Segment-52-pin_a" pointList="-792,-536,-780,-536" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="74XX46-56-LT" endpinid="Node-54-0" pointList="-840,-488,-844,-488" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="74XX46-56-c" endpinid="Seven Segment-52-pin_c" pointList="-792,-520,-780,-520" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="74XX46-56-f" endpinid="Seven Segment-52-pin_f" pointList="-792,-496,-780,-496" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="74XX46-56-d" endpinid="Seven Segment-52-pin_d" pointList="-792,-512,-780,-512" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Seven Segment-52-pin_commona" endpinid="Node-55-1" pointList="-748,-480,-748,-472,-844,-472" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="74XX46-56-e" endpinid="Seven Segment-52-pin_e" pointList="-792,-504,-780,-504" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Node-54-2" endpinid="Node-55-0" pointList="-844,-488,-844,-472" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="74XX46-56-g" endpinid="Seven Segment-52-pin_g" pointList="-792,-488,-780,-488" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Node-55-2" endpinid="Fixed Voltage-53-outnod" pointList="-844,-472,-844,-460" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="74XX46-61-RBI" endpinid="Node-59-1" pointList="-820,-584,-824,-584,-824,-576" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="74XX46-61-b" endpinid="Seven Segment-57-pin_b" pointList="-772,-616,-760,-616" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="74XX46-61-a" endpinid="Seven Segment-57-pin_a" pointList="-772,-624,-760,-624" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="74XX46-61-LT" endpinid="Node-59-0" pointList="-820,-576,-824,-576" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="74XX46-61-c" endpinid="Seven Segment-57-pin_c" pointList="-772,-608,-760,-608" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="74XX46-61-f" endpinid="Seven Segment-57-pin_f" pointList="-772,-584,-760,-584" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="74XX46-61-d" endpinid="Seven Segment-57-pin_d" pointList="-772,-600,-760,-600" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Seven Segment-57-pin_commona" endpinid="Node-60-1" pointList="-728,-568,-728,-560,-824,-560" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="74XX46-61-e" endpinid="Seven Segment-57-pin_e" pointList="-772,-592,-760,-592" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Node-59-2" endpinid="Node-60-0" pointList="-824,-576,-824,-560" />
+
+<item itemtype="Connector" uid="Connector-154" startpinid="74XX46-61-g" endpinid="Seven Segment-57-pin_g" pointList="-772,-576,-760,-576" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="Node-60-2" endpinid="Fixed Voltage-58-outnod" pointList="-824,-560,-824,-548" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="74HC190-30-Q0" endpinid="74XX46-67-A" pointList="-532,-300,-360,-300" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="74HC190-30-Q1" endpinid="74XX46-67-B" pointList="-532,-292,-360,-292" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="74HC190-30-Q2" endpinid="74XX46-67-C" pointList="-532,-284,-360,-284" />
+
+<item itemtype="Connector" uid="Connector-160" startpinid="74HC190-30-Q3" endpinid="74XX46-67-D" pointList="-532,-276,-360,-276" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="74HC190-31-Q0" endpinid="74XX46-68-A" pointList="-440,-204,-360,-204" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="74HC190-31-Q1" endpinid="74XX46-68-B" pointList="-440,-196,-360,-196" />
+
+<item itemtype="Connector" uid="Connector-163" startpinid="74HC190-31-Q2" endpinid="74XX46-68-C" pointList="-440,-188,-360,-188" />
+
+<item itemtype="Connector" uid="Connector-164" startpinid="74HC190-31-Q3" endpinid="74XX46-68-D" pointList="-440,-180,-360,-180" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="74XX46-67-LT" endpinid="Node-70-1" pointList="-360,-252,-388,-252" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="74XX46-67-RBI" endpinid="Node-70-0" pointList="-360,-260,-388,-260,-388,-252" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="74XX46-68-RBI" endpinid="Node-71-1" pointList="-360,-164,-388,-164" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Node-70-2" endpinid="Node-71-0" pointList="-388,-252,-388,-164" />
+
+<item itemtype="Connector" uid="Connector-172" startpinid="74XX46-68-LT" endpinid="Node-72-1" pointList="-360,-156,-388,-156" />
+
+<item itemtype="Connector" uid="Connector-173" startpinid="Node-71-2" endpinid="Node-72-0" pointList="-388,-164,-388,-156" />
+
+<item itemtype="Connector" uid="Connector-175" startpinid="Seven Segment-73-pin_a" endpinid="74XX46-67-a" pointList="-144,-300,-312,-300" />
+
+<item itemtype="Connector" uid="Connector-176" startpinid="74XX46-67-b" endpinid="Seven Segment-73-pin_b" pointList="-312,-292,-144,-292" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="74XX46-67-c" endpinid="Seven Segment-73-pin_c" pointList="-312,-284,-144,-284" />
+
+<item itemtype="Connector" uid="Connector-178" startpinid="74XX46-67-d" endpinid="Seven Segment-73-pin_d" pointList="-312,-276,-144,-276" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="74XX46-67-e" endpinid="Seven Segment-73-pin_e" pointList="-312,-268,-144,-268" />
+
+<item itemtype="Connector" uid="Connector-180" startpinid="74XX46-67-f" endpinid="Seven Segment-73-pin_f" pointList="-312,-260,-144,-260" />
+
+<item itemtype="Connector" uid="Connector-181" startpinid="74XX46-67-g" endpinid="Seven Segment-73-pin_g" pointList="-312,-252,-144,-252" />
+
+<item itemtype="Connector" uid="Connector-183" startpinid="Node-72-2" endpinid="Node-75-0" pointList="-388,-156,-388,-100" />
+
+<item itemtype="Connector" uid="Connector-184" startpinid="Node-75-2" endpinid="Fixed Voltage-69-outnod" pointList="-388,-100,-388,-56" />
+
+<item itemtype="Connector" uid="Connector-185" startpinid="Seven Segment-74-pin_commona" endpinid="Node-76-1" pointList="-180,-148,-180,-100,-228,-100" />
+
+<item itemtype="Connector" uid="Connector-186" startpinid="Seven Segment-73-pin_commona" endpinid="Node-76-0" pointList="-112,-244,-112,-100,-228,-100" />
+
+<item itemtype="Connector" uid="Connector-187" startpinid="Node-76-2" endpinid="Node-75-1" pointList="-228,-100,-388,-100" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="74XX46-68-a" endpinid="Seven Segment-74-pin_a" pointList="-312,-204,-212,-204" />
+
+<item itemtype="Connector" uid="Connector-189" startpinid="74XX46-68-b" endpinid="Seven Segment-74-pin_b" pointList="-312,-196,-212,-196" />
+
+<item itemtype="Connector" uid="Connector-190" startpinid="74XX46-68-c" endpinid="Seven Segment-74-pin_c" pointList="-312,-188,-212,-188" />
+
+<item itemtype="Connector" uid="Connector-191" startpinid="74XX46-68-d" endpinid="Seven Segment-74-pin_d" pointList="-312,-180,-212,-180" />
+
+<item itemtype="Connector" uid="Connector-192" startpinid="74XX46-68-e" endpinid="Seven Segment-74-pin_e" pointList="-312,-172,-212,-172" />
+
+<item itemtype="Connector" uid="Connector-193" startpinid="74XX46-68-f" endpinid="Seven Segment-74-pin_f" pointList="-312,-164,-212,-164" />
+
+<item itemtype="Connector" uid="Connector-194" startpinid="74XX46-68-g" endpinid="Seven Segment-74-pin_g" pointList="-312,-156,-212,-156" />
+
+</circuit>

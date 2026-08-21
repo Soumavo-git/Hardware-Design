@@ -6,9 +6,9 @@
 
 <item itemtype="Fixed Voltage" CircId="Fixed Voltage-6" mainComp="false" Show_id="true" Show_Val="false" Pos="-644,-240" rotation="-90" hflip="1" vflip="1" label="ON/OFF" idLabPos="-30.8773,-21.2398" labelrot="90" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
 
-<item itemtype="Fixed Voltage" CircId="Fixed Voltage-14" mainComp="false" Show_id="true" Show_Val="false" Pos="-612,-264" rotation="-90" hflip="1" vflip="1" label="UP/DOWN" idLabPos="-32.5335,-20.6877" labelrot="90" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="false" />
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-14" mainComp="false" Show_id="true" Show_Val="false" Pos="-612,-264" rotation="-90" hflip="1" vflip="1" label="UP/DOWN" idLabPos="-32.5335,-20.6877" labelrot="90" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
 
-<item itemtype="Clock" CircId="Clock-16" mainComp="false" ShowProp="Freq" Show_id="false" Show_Val="true" Pos="-664,-284" rotation="-90" hflip="1" vflip="1" label="Clock-16" idLabPos="-64,-24" labelrot="0" valLabPos="-29.247,-7.01321" valLabRot="90" Out="true" Running="true" Voltage="5 V" Freq="2 Hz" Always_On="false" />
+<item itemtype="Clock" CircId="Clock-16" mainComp="false" ShowProp="Freq" Show_id="false" Show_Val="true" Pos="-664,-284" rotation="-90" hflip="1" vflip="1" label="Clock-16" idLabPos="-64,-24" labelrot="0" valLabPos="-29.247,-7.01321" valLabRot="90" Out="true" Running="true" Voltage="5 V" Freq="1 Hz" Always_On="false" />
 
 <item itemtype="Subcircuit" CircId="74XX46-21" mainComp="false" Show_id="true" Show_Val="false" Pos="-504,-356" rotation="0" hflip="1" vflip="1" label="74XX46-21" idLabPos="-5.74035,-17.3506" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
 

@@ -36,7 +36,7 @@
 
 <item itemtype="Fixed Voltage" CircId="Fixed Voltage-69" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,-40" rotation="-90" hflip="1" vflip="1" label="Fixed Voltage-69" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
 
-<item itemtype="Seven Segment" CircId="Seven Segment-73" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,-276" rotation="0" hflip="1" vflip="1" label="Seven Segment-73" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+<item itemtype="Seven Segment" CircId="Seven Segment-73" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,-276" rotation="0" hflip="1" vflip="1" label="Seven Segment-73" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
 
 <item itemtype="Seven Segment" CircId="Seven Segment-74" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,-180" rotation="0" hflip="1" vflip="1" label="Seven Segment-74" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="false" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
 
@@ -238,19 +238,19 @@
 
 <item itemtype="Connector" uid="Connector-173" startpinid="Node-71-2" endpinid="Node-72-0" pointList="-388,-164,-388,-156" />
 
-<item itemtype="Connector" uid="Connector-175" startpinid="Seven Segment-73-pin_a" endpinid="74XX46-67-a" pointList="-144,-300,-312,-300" />
+<item itemtype="Connector" uid="Connector-175" startpinid="Seven Segment-73-pin_a" endpinid="74XX46-67-a" pointList="-76,-300,-312,-300" />
 
-<item itemtype="Connector" uid="Connector-176" startpinid="74XX46-67-b" endpinid="Seven Segment-73-pin_b" pointList="-312,-292,-144,-292" />
+<item itemtype="Connector" uid="Connector-176" startpinid="74XX46-67-b" endpinid="Seven Segment-73-pin_b" pointList="-312,-292,-76,-292" />
 
-<item itemtype="Connector" uid="Connector-177" startpinid="74XX46-67-c" endpinid="Seven Segment-73-pin_c" pointList="-312,-284,-144,-284" />
+<item itemtype="Connector" uid="Connector-177" startpinid="74XX46-67-c" endpinid="Seven Segment-73-pin_c" pointList="-312,-284,-76,-284" />
 
-<item itemtype="Connector" uid="Connector-178" startpinid="74XX46-67-d" endpinid="Seven Segment-73-pin_d" pointList="-312,-276,-144,-276" />
+<item itemtype="Connector" uid="Connector-178" startpinid="74XX46-67-d" endpinid="Seven Segment-73-pin_d" pointList="-312,-276,-76,-276" />
 
-<item itemtype="Connector" uid="Connector-179" startpinid="74XX46-67-e" endpinid="Seven Segment-73-pin_e" pointList="-312,-268,-144,-268" />
+<item itemtype="Connector" uid="Connector-179" startpinid="74XX46-67-e" endpinid="Seven Segment-73-pin_e" pointList="-312,-268,-76,-268" />
 
-<item itemtype="Connector" uid="Connector-180" startpinid="74XX46-67-f" endpinid="Seven Segment-73-pin_f" pointList="-312,-260,-144,-260" />
+<item itemtype="Connector" uid="Connector-180" startpinid="74XX46-67-f" endpinid="Seven Segment-73-pin_f" pointList="-312,-260,-76,-260" />
 
-<item itemtype="Connector" uid="Connector-181" startpinid="74XX46-67-g" endpinid="Seven Segment-73-pin_g" pointList="-312,-252,-144,-252" />
+<item itemtype="Connector" uid="Connector-181" startpinid="74XX46-67-g" endpinid="Seven Segment-73-pin_g" pointList="-312,-252,-76,-252" />
 
 <item itemtype="Connector" uid="Connector-183" startpinid="Node-72-2" endpinid="Node-75-0" pointList="-388,-156,-388,-100" />
 
@@ -258,7 +258,7 @@
 
 <item itemtype="Connector" uid="Connector-185" startpinid="Seven Segment-74-pin_commona" endpinid="Node-76-1" pointList="-180,-148,-180,-100,-228,-100" />
 
-<item itemtype="Connector" uid="Connector-186" startpinid="Seven Segment-73-pin_commona" endpinid="Node-76-0" pointList="-112,-244,-112,-100,-228,-100" />
+<item itemtype="Connector" uid="Connector-186" startpinid="Seven Segment-73-pin_commona" endpinid="Node-76-0" pointList="-44,-244,-44,-100,-228,-100" />
 
 <item itemtype="Connector" uid="Connector-187" startpinid="Node-76-2" endpinid="Node-75-1" pointList="-228,-100,-388,-100" />
 
